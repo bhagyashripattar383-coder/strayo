@@ -1,0 +1,19 @@
+{
+  "name": "strayo-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "description": "I have built the requested modern, responsive hostel management web application with a beautiful dark-themed UI.",
+  "main": "script.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.22.4"
+  }
+}
